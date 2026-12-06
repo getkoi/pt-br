@@ -72,7 +72,7 @@ Com fluxo: "O cache guarda respostas já calculadas, então o sistema consulta m
 
 - **Dado antes do novo.** Comece a frase pelo que o leitor já conhece e termine pela informação nova, para que o fim de uma frase prepare o começo da seguinte.
 - **Relação explícita.** Quando duas ideias se ligam por causa, contraste, condição, consequência ou tempo, diga a relação com um conectivo simples: porque, por isso, mas, embora, se, então, quando, depois. Esses conectivos carregam sentido e ficam no texto mesmo na revisão de cortes.
-- **A ideia inclui o que depende dela.** A causa, a condição, a ressalva e o exemplo curto ficam na mesma frase da afirmação que completam. Abra frase nova quando o assunto mudar.
+- **A ideia inclui o que depende dela.** A causa, a condição, a ressalva e o exemplo curto ficam na mesma frase da afirmação que completam, até o teto de 25 palavras. Abra frase nova quando o assunto mudar ou quando a frase passar do teto, e nesse caso divida na relação mais fraca.
 - **Sujeito estável.** Mantenha o mesmo sujeito ou tema ao longo do parágrafo e troque quando o tema mudar.
 - **Ritmo.** Alterne frases curtas e médias. Três frases seguidas com menos de dez palavras, ou com a mesma estrutura, indicam texto picotado: una duas delas pela relação que têm. Reserve a frase curta isolada para a ênfase, no máximo uma por parágrafo.
 
@@ -166,7 +166,7 @@ Preserve detalhe específico e difícil de inventar, sentimento misto e referên
 2. **Frases.** Revise as que passam de 25 palavras e divida no ponto em que o assunto muda. Conte até ponto final, interrogação ou exclamação, porque ponto e vírgula não reinicia a contagem. Respeite as exceções de voz e conteúdo literal.
 3. **Cortes.** Pergunte em cada trecho: "Posso dizer isso de forma mais simples, curta ou direta?" Se puder, reescreva. Elimine repetições, preâmbulos, qualificadores vazios, exemplos redundantes e conclusões que só recapitulam, e una trechos que dizem a mesma coisa. Mantenha os conectivos que carregam relação lógica.
 4. **Tamanho.** Compare o texto com o original, ou com o primeiro rascunho quando for criação. Se ele cresceu sem ganhar informação, explicação ou fluxo, faça outra revisão de cortes. O alvo é o menor texto que preserva o sentido, sem percentual fixo de redução.
-5. **Fluxo.** Releia o texto já cortado, um parágrafo por vez. Onde houver três frases curtas seguidas, ou uma ligação que o leitor precise adivinhar, una as frases ou recoloque o conectivo. Confira cada sinal pelas regras de [Fluxo de leitura](#fluxo-de-leitura).
+5. **Fluxo.** Releia o texto já cortado, um parágrafo por vez. Onde houver três frases curtas seguidas, ou uma ligação que o leitor precise adivinhar, una as frases ou recoloque o conectivo, sem passar de 25 palavras por frase. Confira cada sinal pelas regras de [Fluxo de leitura](#fluxo-de-leitura).
 6. **Sentido.** Confira se os cortes preservam fatos, números, condições, exceções, incertezas, fontes e passos necessários. Valide também as relações do diagrama. Se o leitor precisar adivinhar algo, recoloque a explicação. Termine quando novos cortes prejudicarem a clareza ou a precisão.
 
 Na prosa, revise travessões, ponto e vírgula e tríades decorativas conforme as regras acima. Mantenha registro consistente e brasileiro. Troque expressões figuradas vagas pela ação literal.
