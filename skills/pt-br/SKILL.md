@@ -5,7 +5,7 @@ disable-model-invocation: true
 license: MIT
 allowed-tools: Read Write Edit Grep Glob AskUserQuestion
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   language: pt-BR
 ---
 
