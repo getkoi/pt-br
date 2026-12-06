@@ -67,6 +67,7 @@ Invoque a skill pelo nome qualificado do plugin:
 - [`skills/pt-br/references/linguagem-simples.md`](./skills/pt-br/references/linguagem-simples.md): exemplos de simplificação técnica, fluxo de leitura, diagramas e cortes.
 - [`skills/pt-br/references/interacao.md`](./skills/pt-br/references/interacao.md): regras de interação no chat.
 - [`skills/pt-br/agents/openai.yaml`](./skills/pt-br/agents/openai.yaml): apresentação e política de invocação explícita.
+- [`scripts/check.py`](./scripts/check.py): checks de manifestos, versão e links, rodados no CI.
 
 ## Licença
 
