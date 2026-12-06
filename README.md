@@ -49,7 +49,7 @@ Invoque a skill pelo nome qualificado do plugin:
 - Remove padrões comuns de texto gerado por IA.
 - Corrige construções traduzidas literalmente do inglês.
 - Preserva o sentido, a cobertura e a voz do autor.
-- Simplifica linguagem técnica com frases curtas e termos explicados.
+- Simplifica linguagem técnica com frases claras, bem encadeadas e termos explicados.
 - Prioriza diagramas quando facilitam a explicação.
 - Revisa o tamanho do texto e corta excessos sem perder entendimento.
 - Adapta vocabulário, ortografia e formatação ao português brasileiro.
@@ -64,8 +64,10 @@ Invoque a skill pelo nome qualificado do plugin:
 - [`skills/pt-br/SKILL.md`](./skills/pt-br/SKILL.md): instruções principais e checklist.
 - [`skills/pt-br/references/padroes.md`](./skills/pt-br/references/padroes.md): catálogo detalhado de padrões com exemplos.
 - [`skills/pt-br/references/exemplo.md`](./skills/pt-br/references/exemplo.md): calibração de voz e exemplo completo.
-- [`skills/pt-br/references/linguagem-simples.md`](./skills/pt-br/references/linguagem-simples.md): exemplos de simplificação técnica, diagramas e cortes.
+- [`skills/pt-br/references/linguagem-simples.md`](./skills/pt-br/references/linguagem-simples.md): exemplos de simplificação técnica, fluxo de leitura, diagramas e cortes.
+- [`skills/pt-br/references/interacao.md`](./skills/pt-br/references/interacao.md): regras de interação no chat.
 - [`skills/pt-br/agents/openai.yaml`](./skills/pt-br/agents/openai.yaml): apresentação e política de invocação explícita.
+- [`scripts/check.py`](./scripts/check.py): checks de manifestos, versão e links, rodados no CI.
 
 ## Licença
 
